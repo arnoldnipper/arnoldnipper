@@ -4,7 +4,7 @@ Chief Technology Evangelist @ DE-CIX — one of the world's leading Internet exc
 
 "Stop talking, start planting."
 
-A 37 year veteran of the Internet: I helped build one of the first commercial ISPs in Germany and set up DE‑CIX in 1995. I focus on resilient, open, and community-driven Internet infrastructure.
+A 37-year veteran of the Internet: I helped build one of the first commercial ISPs in Germany and set up DE‑CIX in 1995. I focus on resilient, open, and community-driven Internet infrastructure.
 
 ---
 
@@ -18,7 +18,7 @@ A 37 year veteran of the Internet: I helped build one of the first commercial IS
 ---
 
 ## What I do
-I evangelize modern peering, resilient interconnection, and community-driven networking. I speak at industry events, advise operators and regulators, and work to make the Internet more robust, efficient, and open.
+I evangelise modern peering, resilient interconnection, and community-driven networking. I speak at industry events, advise operators and regulators, and work to make the Internet more robust, efficient, and open.
 
 ---
 
